@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Ultimate Claude Texting Skill for Android">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1324"/>
+      <stop offset="1" stop-color="#17143A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#3DDC97" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3DDC97" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#B8A6FF" fill-opacity="0.12"/>
+    </pattern>
+    <style>
+      .t { font-family: 'Segoe UI', 'Inter', system-ui, sans-serif; }
+      .m { font-family: 'Cascadia Mono', 'Consolas', monospace; }
+      .b { opacity: 1; animation: pop 12s infinite backwards; transform-box: fill-box; transform-origin: center; }
+      .b1 { animation-delay: 0.4s; } .b2 { animation-delay: 2.2s; } .b3 { animation-delay: 4.0s; }
+      .b4 { animation-delay: 5.8s; } .b5 { animation-delay: 7.4s; }
+      @keyframes pop {
+        0% { opacity: 0; transform: translateY(14px) scale(0.96); }
+        4% { opacity: 1; transform: translateY(0) scale(1); }
+        88% { opacity: 1; }
+        96%, 100% { opacity: 0; }
+      }
+      .typing circle { animation: blink 1.2s infinite; }
+      .typing circle:nth-child(2) { animation-delay: 0.2s; } .typing circle:nth-child(3) { animation-delay: 0.4s; }
+      @keyframes blink { 0%, 60%, 100% { opacity: 0.25; } 30% { opacity: 1; } }
+      .shield { animation: breathe 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+    </style>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#dots)"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+
+  <!-- title -->
+  <text x="64" y="92" class="m" font-size="18" fill="#3DDC97" letter-spacing="3">CLAUDE CODE SKILL · ANDROID · GOOGLE MESSAGES</text>
+  <text x="62" y="160" class="t" font-size="56" font-weight="800" fill="#E9EDFF">Ultimate Claude</text>
+  <text x="62" y="222" class="t" font-size="56" font-weight="800" fill="#E9EDFF">Texting Skill <tspan fill="#B8A6FF">for Android</tspan></text>
+  <text x="64" y="270" class="t" font-size="21" fill="#8A93B8">Your texts, searchable by Claude. Replies only with your yes.</text>
+  <text x="64" y="298" class="t" font-size="21" fill="#8A93B8">Everything stays on your PC.</text>
+
+  <!-- feature chips -->
+  <g class="t" font-size="15" font-weight="600">
+    <rect x="64" y="330" width="150" height="34" rx="17" fill="#3DDC97" fill-opacity="0.14" stroke="#3DDC97" stroke-opacity="0.5"/>
+    <text x="139" y="352" text-anchor="middle" fill="#3DDC97">QR or emoji pairing</text>
+    <rect x="226" y="330" width="138" height="34" rx="17" fill="#B8A6FF" fill-opacity="0.14" stroke="#B8A6FF" stroke-opacity="0.5"/>
+    <text x="295" y="352" text-anchor="middle" fill="#B8A6FF">voice memos</text>
+    <rect x="376" y="330" width="130" height="34" rx="17" fill="#FFC164" fill-opacity="0.14" stroke="#FFC164" stroke-opacity="0.5"/>
+    <text x="441" y="352" text-anchor="middle" fill="#FFC164">kill switch</text>
+    <rect x="518" y="330" width="140" height="34" rx="17" fill="#E9EDFF" fill-opacity="0.08" stroke="#E9EDFF" stroke-opacity="0.35"/>
+    <text x="588" y="352" text-anchor="middle" fill="#E9EDFF">relay watchers</text>
+  </g>
+
+  <!-- phone -->
+  <g transform="translate(800 28)">
+    <rect x="0" y="0" width="300" height="372" rx="38" fill="#0A0E1C" stroke="#2A3156" stroke-width="3"/>
+    <rect x="12" y="12" width="276" height="348" rx="28" fill="#121833"/>
+    <circle cx="150" cy="30" r="5" fill="#2A3156"/>
+    <text x="34" y="66" class="t" font-size="15" font-weight="700" fill="#E9EDFF">Sam</text>
+    <text x="34" y="84" class="t" font-size="12" fill="#8A93B8">reports bugs in the bakery app</text>
+    <line x1="24" y1="98" x2="276" y2="98" stroke="#2A3156"/>
+
+    <g class="b b1">
+      <rect x="28" y="112" width="190" height="44" rx="16" fill="#252D52"/>
+      <text x="42" y="132" class="t" font-size="13" fill="#E9EDFF">checkout button does</text>
+      <text x="42" y="149" class="t" font-size="13" fill="#E9EDFF">nothing on the app 😩</text>
+    </g>
+    <g class="b b2">
+      <rect x="28" y="162" width="132" height="30" rx="15" fill="#252D52"/>
+      <text x="42" y="182" class="t" font-size="13" fill="#B8A6FF">🎙 voice memo 0:14</text>
+    </g>
+    <g class="b b3">
+      <rect x="84" y="200" width="190" height="44" rx="16" fill="#3DDC97"/>
+      <text x="98" y="220" class="t" font-size="13" fill="#0E1324" font-weight="600">Claude here: got it,</text>
+      <text x="98" y="237" class="t" font-size="13" fill="#0E1324" font-weight="600">working on it now.</text>
+    </g>
+    <g class="b b4">
+      <rect x="84" y="252" width="190" height="58" rx="16" fill="#3DDC97"/>
+      <text x="98" y="272" class="t" font-size="13" fill="#0E1324" font-weight="600">I just fixed it: checkout</text>
+      <text x="98" y="289" class="t" font-size="13" fill="#0E1324" font-weight="600">saves again. Can you let</text>
+      <text x="98" y="304" class="t" font-size="13" fill="#0E1324" font-weight="600">me know if it works?</text>
+    </g>
+    <g class="b b5">
+      <rect x="28" y="318" width="92" height="30" rx="15" fill="#252D52"/>
+      <text x="42" y="338" class="t" font-size="13" fill="#E9EDFF">works! 🙌</text>
+    </g>
+  </g>
+
+  <!-- shield -->
+  <g transform="translate(1124 46)"><g class="shield">
+    <path d="M24 0 L46 9 V26 C46 40 36 50 24 54 C12 50 2 40 2 26 V9 Z" fill="#FFC164" fill-opacity="0.18" stroke="#FFC164" stroke-width="2"/>
+    <path d="M14 27 L21 34 L35 19" fill="none" stroke="#FFC164" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
+</svg>

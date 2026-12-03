@@ -1,0 +1,30 @@
+# Ultimate Claude Texting Skill for Android
+
+> A Claude Code skill and local toolkit that links a Windows PC to Google Messages on the owner's own Android
+> phone. Texts are stored only on the PC with secrets hidden; Claude searches, summarizes and drafts replies;
+> nothing is sent without the owner's yes. Extras: voice memo transcription, screen-recording frame grids,
+> daily reminder texts to yourself, and relay watchers that hand a trusted person's texted bug reports to a
+> Claude Code project chat. License: AGPL-3.0-or-later.
+
+## Start here
+- [AGENTS.md](https://raw.githubusercontent.com/F0rger123/ultimate-claude-texting-skill-android/main/AGENTS.md): what it is, questions to ask, setup and checks, never-do list
+- [SKILL.md](https://raw.githubusercontent.com/F0rger123/ultimate-claude-texting-skill-android/main/skill/android-texting/SKILL.md): the skill's router and hard rules
+- [README.md](https://raw.githubusercontent.com/F0rger123/ultimate-claude-texting-skill-android/main/README.md): overview, diagrams, screenshots
+
+## Skill reference
+- [setup](https://raw.githubusercontent.com/F0rger123/ultimate-claude-texting-skill-android/main/skill/android-texting/reference/setup.md)
+- [pairing](https://raw.githubusercontent.com/F0rger123/ultimate-claude-texting-skill-android/main/skill/android-texting/reference/pairing.md): QR code or Google-account emoji pairing, keeping it running
+- [daily use](https://raw.githubusercontent.com/F0rger123/ultimate-claude-texting-skill-android/main/skill/android-texting/reference/daily-use.md)
+- [guardrails](https://raw.githubusercontent.com/F0rger123/ultimate-claude-texting-skill-android/main/skill/android-texting/reference/guardrails.md)
+- [media](https://raw.githubusercontent.com/F0rger123/ultimate-claude-texting-skill-android/main/skill/android-texting/reference/media.md)
+- [reminders](https://raw.githubusercontent.com/F0rger123/ultimate-claude-texting-skill-android/main/skill/android-texting/reference/reminders.md)
+- [relay watchers](https://raw.githubusercontent.com/F0rger123/ultimate-claude-texting-skill-android/main/skill/android-texting/reference/relay-watchers.md)
+- [troubleshooting](https://raw.githubusercontent.com/F0rger123/ultimate-claude-texting-skill-android/main/skill/android-texting/reference/troubleshooting.md)
+
+## Code
+- connector/: textlink (Go, mautrix-gmessages libgm): pair, run, status, diag, unpair
+- textassist/mcp_server.py: the tools Claude can call (read-only plus queue_draft)
+- textassist/cli.py: the owner's controls (approve, send, rules, kill switch)
+- textassist/policy.py, textassist/autosend.py: modes, allowlists, quiet hours, caps, cooldown
+- textassist/redact.py: hiding login codes and secrets
+- textassist/relay.py, scripts/relay_watch.py, scripts/relay_done.py: relay watchers

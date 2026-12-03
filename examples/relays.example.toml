@@ -1,0 +1,39 @@
+# Relay watchers: copy this file to your data folder as relays.toml
+# (%LOCALAPPDATA%\ClaudeAndroidTexting\relays.toml, or $TEXTASSIST_HOME/relays.toml) and edit it.
+# It holds real phone numbers, so it never goes in Git.
+#
+# Every number here must also be on auto_send_numbers in config.toml, or the watcher cannot text back.
+# Only set up a relay for someone you trust, after you have said yes to texting them automatically.
+
+# Example 1: a friend reports problems with your app. Hand-off to your app's Claude Code chat.
+[[relay]]
+name = "app-bugs"                 # short id: lowercase letters, digits, dashes
+person = "Sam"                    # how reports and logs name them
+number = "+15555550123"           # their number (fictional here)
+project = "Sunny Side Bakery app" # what they report about, shown in the report
+trigger = "keywords"              # keywords: a topic word AND a problem word ("the app won't load")
+topic_words = ["app", "order", "checkout", "login", "button", "menu", "receipt", "crash"]
+gather_seconds = 150              # wait this long after their last text for more texts, photos, voice memos
+max_per_day = 12
+handoff = "chat"                  # a scheduled Claude Code task carries each report to the project chat
+ack = "Claude here: got it, working on it now. I'll text you when it's fixed so you can check it."
+question_ack = "Claude here: good question, I'm checking so I give you the right answer. I'll text you back shortly."
+done = "Claude here: I just fixed it: {summary}. Can you let me know if it works?"
+answer = "Claude here: {summary}"
+transcribe = true                 # voice memos become text on this PC (pip install faster-whisper)
+
+# Example 2: a collaborator starts each request with "Claude". Claude Code runs on its own, on a branch.
+[[relay]]
+name = "game-requests"
+person = "Alex"
+number = "+15555550124"
+project = "Puzzle game"
+project_dir = 'C:\Users\you\Projects\puzzle-game'
+trigger = "prefix"                # only texts that start with the prefix ("Claude, add a pause button")
+prefix = "claude"
+gather_seconds = 120
+max_per_day = 6
+handoff = "headless"              # runs `claude -p` in a fresh git worktree, never pushes to main
+push_branch = false               # true: push the work to relay/game-requests/<id> for review
+ack = "Got it! Claude here. Send any extra details or screenshots in the next 2 minutes, then I'll start."
+done = "Claude here: done: {summary}. It's on a branch for review."

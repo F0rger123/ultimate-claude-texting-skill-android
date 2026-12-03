@@ -1,0 +1,13 @@
+Ultimate Claude Texting Skill for Android
+Copyright (C) 2026 F0rger123
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero
+General Public License as published by the Free Software Foundation, either version 3 of the License, or (at
+your option) any later version. See LICENSE.
+
+connector/ (textlink) is built on mautrix-gmessages (pkg/libgm) by Tulir Asokan and contributors,
+https://github.com/mautrix/gmessages, licensed under the GNU Affero General Public License v3.0. Because
+textlink links that library, the combined work and this repository are distributed under the AGPL-3.0.
+
+This project is not affiliated with or endorsed by Google. Google Messages and Android are trademarks of
+Google LLC.

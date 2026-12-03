@@ -1,0 +1,26 @@
+# Never commit messages, contacts, exports, settings, pairing or sign-in files.
+*.db
+*.db-wal
+*.db-shm
+*.ndjson
+messages-*.zip
+contacts-*.json
+config.toml
+relays.toml
+session.bin
+session.bin.tmp
+cookies.json
+*.log
+KILL_SWITCH
+.env
+.env.*
+live/
+reports/
+
+__pycache__/
+*.egg-info/
+.venv/
+build/
+dist/
+connector/*.exe
+connector/*.png

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "android-texting": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "textassist.cli", "mcp"]
+    }
+  }
+}
