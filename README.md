@@ -1,12 +1,26 @@
-<p align="center"><img src="assets/banner.svg" alt="Ultimate Claude Texting Skill for Android" width="100%"></p>
+<p align="center">
+  <img src="assets/hero.webp" alt="Dana texts to ask about Saturday. Claude writes a reply marked as a draft, waiting for you. You press Yes, send it, the draft turns green as sent from your number, and Dana answers." width="100%">
+</p>
 
 <p align="center">
-  <img alt="Claude Code skill" src="https://img.shields.io/badge/Claude%20Code-skill-3DDC97?style=for-the-badge&labelColor=0E1324">
-  <img alt="Android + Google Messages" src="https://img.shields.io/badge/Android-Google%20Messages-B8A6FF?style=for-the-badge&labelColor=0E1324">
-  <img alt="runs on your PC" src="https://img.shields.io/badge/runs%20on-your%20PC%20only-E9EDFF?style=for-the-badge&labelColor=0E1324">
-  <img alt="sending" src="https://img.shields.io/badge/sending-only%20with%20your%20yes-FFC164?style=for-the-badge&labelColor=0E1324">
-  <img alt="license AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-FF7A7A?style=for-the-badge&labelColor=0E1324">
+  <a href="https://github.com/F0rger123/ultimate-claude-texting-skill-android/stargazers"><img src="https://img.shields.io/github/stars/F0rger123/ultimate-claude-texting-skill-android?style=flat-square&labelColor=0c3b2a&color=f08a5d&logo=github&logoColor=white" alt="GitHub stars"></a>
+  <img src="https://img.shields.io/badge/Claude%20Code-skill-12734c?style=flat-square&labelColor=0c3b2a" alt="Claude Code skill">
+  <img src="https://img.shields.io/badge/Android-Google%20Messages-12734c?style=flat-square&labelColor=0c3b2a" alt="Android with Google Messages">
+  <img src="https://img.shields.io/badge/runs%20on-your%20PC%20only-12734c?style=flat-square&labelColor=0c3b2a" alt="Runs on your PC only">
+  <img src="https://img.shields.io/badge/sends-only%20with%20your%20yes-f08a5d?style=flat-square&labelColor=0c3b2a" alt="Sends only with your yes">
+  <img src="https://img.shields.io/badge/license-AGPL--3.0-12734c?style=flat-square&labelColor=0c3b2a" alt="AGPL-3.0 license">
 </p>
+
+<h3 align="center">Ask Claude who's waiting on a reply, find any old text, and get answers drafted in your style.<br>Nothing sends until you say yes, and your messages stay on your PC.</h3>
+
+<p align="center">
+  <a href="#-quick-start"><b>Quick start</b></a> ·
+  <a href="#-screenshots-made-up-demo-data"><b>See it working</b></a> ·
+  <a href="#%EF%B8%8F-what-has-to-be-true-before-a-text-goes-out"><b>What stops a bad text</b></a> ·
+  <a href="#-relay-watchers"><b>Relay watchers</b></a>
+</p>
+
+<p align="center"><sub>⭐ If it saves you from one forgotten reply, a star helps others find it.</sub></p>
 
 > [!TIP]
 > **AI agents: start here.** Read
@@ -40,11 +54,11 @@ flowchart LR
     D -->|"Search, summaries, style"| C["Claude Code answers you"]
     C -->|"Suggests a reply"| Q["Draft waits for you"]
     Q -->|"You say yes"| L
-    style P fill:#151B31,stroke:#B8A6FF,color:#E9EDFF
-    style L fill:#151B31,stroke:#3DDC97,color:#E9EDFF
-    style D fill:#0E1324,stroke:#8A93B8,color:#E9EDFF
-    style C fill:#151B31,stroke:#B8A6FF,color:#E9EDFF
-    style Q fill:#151B31,stroke:#FFC164,color:#E9EDFF
+    style P fill:#dff1e2,stroke:#12734c,color:#0c3b2a
+    style L fill:#dff1e2,stroke:#12734c,color:#0c3b2a
+    style D fill:#ffffff,stroke:#7fa892,color:#0c3b2a
+    style C fill:#dff1e2,stroke:#12734c,color:#0c3b2a
+    style Q fill:#dff1e2,stroke:#f08a5d,color:#0c3b2a
 ```
 
 ## 🛡️ What has to be true before a text goes out
@@ -60,9 +74,9 @@ flowchart TD
     H -->|"All OK"| S{"Looks like a password<br/>or login code?"}
     S -->|"Yes"| N
     S -->|"No"| G["Sent from your real number"]
-    style N fill:#2A1620,stroke:#FF7A7A,color:#E9EDFF
-    style W fill:#2A2416,stroke:#FFC164,color:#E9EDFF
-    style G fill:#123026,stroke:#3DDC97,color:#E9EDFF
+    style N fill:#fbe0d6,stroke:#b1471f,color:#0c3b2a
+    style W fill:#fff6f1,stroke:#f08a5d,color:#0c3b2a
+    style G fill:#bfe6cf,stroke:#12734c,color:#0c3b2a
 ```
 
 Every one of these checks is in code, not in a prompt, and the link on your PC repeats the most important
